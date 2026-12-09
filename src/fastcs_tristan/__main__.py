@@ -1,24 +1,10 @@
-"""Interface for ``python -m fastcs_tristan``."""
+from fastcs.launch import launch
 
-from argparse import ArgumentParser
-from collections.abc import Sequence
+from fastcs_tristan import __version__
 
-from . import __version__
+from .controllers.odin.tristan_odin_controller import TristanOdinController
+from .controllers.tristan_controller import TristanController
 
-__all__ = ["main"]
-
-
-def main(args: Sequence[str] | None = None) -> None:
-    """Argument parser for the CLI."""
-    parser = ArgumentParser()
-    parser.add_argument(
-        "-v",
-        "--version",
-        action="version",
-        version=__version__,
-    )
-    parser.parse_args(args)
-
-
-if __name__ == "__main__":
-    main()
+launch(
+    controller_classes=[TristanController, TristanOdinController], version=__version__
+)

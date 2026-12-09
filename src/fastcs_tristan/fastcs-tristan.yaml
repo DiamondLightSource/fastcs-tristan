@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=schema.json
+controllers:
+  - id: TRISTAN
+    type: fastcs_tristan.TristanController
+    connection_settings:
+      ip: "localhost"
+      port: 8081
+    api_version: "1.8.0"
+transport:
+  - epicsca: {}
+    gui:
+      title: "Tristan - TRISTAN"
+      output_dir: ./opi/
