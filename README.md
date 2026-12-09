@@ -15,6 +15,7 @@ What            | Where
 Source          | <https://github.com/DiamondLightSource/fastcs-tristan>
 PyPI            | `pip install fastcs-tristan`
 Docker          | `docker run ghcr.io/diamondlightsource/fastcs-tristan:latest`
+Documentation   | <https://diamondlightsource.github.io/fastcs-tristan>
 Releases        | <https://github.com/DiamondLightSource/fastcs-tristan/releases>
 
 This is where you should put some images or code snippets that illustrate
@@ -32,3 +33,7 @@ Or if it is a commandline tool then you might put some example commands here:
 ```
 python -m fastcs_tristan --version
 ```
+
+<!-- README only content. Anything below this line won't be included in index.md -->
+
+See https://diamondlightsource.github.io/fastcs-tristan for more detailed documentation.
